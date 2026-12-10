@@ -44,3 +44,4 @@ Microservice leaderboard pipeline serving 500+ simultaneous connections at sub-1
 `Python` `Flask` `PyTorch` `EC2` `S3` `SQS` `IAM` `CloudWatch`
 
 Asynchronous, fault-tolerant inference pipeline with a custom auto-scaling controller, processing 100 concurrent recognition requests in under 3 seconds.
+d
