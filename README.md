@@ -27,7 +27,7 @@
 | Data & Caching | PostgreSQL, MongoDB, Redis, Pinecone |
 | Cloud & DevOps | AWS, Docker, Kubernetes, Apache Kafka, Git, GitHub Actions, RHEL Linux |
 | Quality & Observability | Go testing, Pytest, AWS CloudWatch, TDD |
-| AI-Assisted Dev | Claude Code, Cursor IDE, Warp, n8n, Postman, RAG, MCP |
+| AI-Assisted Dev | Claude Code, OpenCode, Postman, RAG, MCP 
 
 ---
 
