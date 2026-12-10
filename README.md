@@ -2,7 +2,7 @@
 
 # Hi, I'm Devansh Tomar 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&letterSpacing=1px&duration=3000&pause=1200&color=2E9EF7&center=true&vCenter=true&width=900&height=50&lines=Backend+Engineer+%2F+Go+%2F+Python;Building+secure%2C+scalable+distributed+systems;MS+Computer+Science+%40+Arizona+State+University)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&letterSpacing=1px&duration=3000&pause=1200&color=2E9EF7&center=true&vCenter=true&width=900&height=50&lines=Backend+Engineer+%2F+Go+%2F+Python;Building+secure%2C+scalable+distributed+systems;MS+Computer+Science+%30+Arizona+State+University)](https://git.io/typing-svg)
 
 [![Email](https://img.shields.io/badge/Email-tomardevansh01%40gmail.com-2E9EF7?style=flat&logo=gmail&logoColor=white)](mailto:tomardevansh01@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Devansh_Tomar-2E9EF7?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devansh-tomar-08/)
